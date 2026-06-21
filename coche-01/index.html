@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto - Coche</title>
+    <meta name="description" content="Presentación de coches con diseño responsive y enlaces a modelos reales de automóviles para un proyecto de HTML y CSS.">
+    <meta name="keywords" content="coches, automóviles, proyecto HTML CSS, coche deportivo, diseño responsive, SEO">
+    <meta name="author" content="Cristofer Díaz">
+    <meta name="theme-color" content="#2b63ff">
+    <meta property="og:title" content="MiCoche – Presentación de coche deportivo">
+    <meta property="og:description" content="Proyecto web responsive con información de coches, galería y enlaces a vehículos reales.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="imagenes/deportivo04.avif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#">MiCoche</a>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#features">Características</a></li>
+                    <li><a href="#gallery">Galería</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1>Tu próximo coche, preparado para la ciudad</h1>
+                    <p>Proyecto práctico de HTML y CSS replicando un diseño propuesto. Responsive, accesible y validable.</p>
+                    <p class="hero-cta">
+                        <a class="btn primary" href="#contact">Pedir información</a>
+                        <a class="btn ghost" href="#gallery">Ver galería</a>
+                    </p>
+                </div>
+                <div class="hero-image">
+                    <img src="imagenes/imagen02.jpg" alt="Coche deportivo modelo principal - vista frontal" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="container features">
+            <h2>Características destacadas</h2>
+            <div class="features-grid">
+                <article class="feature">
+                    <h3>Consumo eficiente</h3>
+                    <p>Diseñado para optimizar cada kilómetro.</p>
+                </article>
+                <article class="feature">
+                    <h3>Asistencia avanzada</h3>
+                    <p>Sistemas de ayuda al conductor integrados.</p>
+                </article>
+                <article class="feature">
+                    <h3>Conectividad</h3>
+                    <p>Integración con tu móvil y servicios en la nube.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="products" class="container products">
+            <h2>Productos reales</h2>
+            <div class="product-grid">
+                <article class="product">
+                    <h3><a href="https://www.tesla.com/model3" target="_blank" rel="noopener">Tesla Model 3</a></h3>
+                    <p>Sedán eléctrico con autonomía real, diseño moderno y tecnología de asistencia al conductor.</p>
+                </article>
+                <article class="product">
+                    <h3><a href="https://www.mercedes-benz.com/es/automoviles/clase-c/" target="_blank" rel="noopener">Mercedes-Benz Clase C</a></h3>
+                    <p>Modelo premium con confort, seguridad avanzada y detalles de ingeniería de alta gama.</p>
+                </article>
+                <article class="product">
+                    <h3><a href="https://www.toyota.com/corolla/" target="_blank" rel="noopener">Toyota Corolla</a></h3>
+                    <p>Compacto eficiente y confiable, ideal para la ciudad y con historia de calidad global.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="gallery" class="container gallery">
+            <h2>Galería</h2>
+            <div class="gallery-grid">
+                <figure><img src="imagenes/imagen01.jpg" alt="Coche elegante modelo marketing - vista lateral" loading="lazy"><figcaption>Diseño Elegante</figcaption></figure>
+                <figure><img src="imagenes/interior1.jpeg" alt="Interior del coche con tecnología avanzada - detalles del habitáculo" loading="lazy"><figcaption>Interior Premium</figcaption></figure>
+                <figure><img src="imagenes/deportivo02.webp" alt="Coche deportivo versión mejorada - detalles técnicos" loading="lazy"><figcaption>Versión Deportiva</figcaption></figure>
+                <figure><img src="imagenes/deportivo03.webp" alt="Coche con sistemas avanzados - vista diagonal" loading="lazy"><figcaption>Tecnología Avanzada</figcaption></figure>
+                <figure><img src="imagenes/deportivo04.avif" alt="Detalle del coche diseño aerodinámico - vista lateral" loading="lazy"><figcaption>Aerodinámica</figcaption></figure>
+                <figure><img src="imagenes/deportivo01.jpg" alt="Coche deportivo modelo clásico - vista frontal" loading="lazy"><figcaption>Colección Clásica</figcaption></figure>
+            </div>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h2>Contacto</h2>
+            <form action="#" method="post" class="contact-form" novalidate>
+                <label for="name">Nombre</label>
+                <input id="name" name="name" type="text" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required>
+
+                <label for="message">Mensaje</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button class="btn primary" type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 MiCoche. Proyecto de HTML y CSS.</p>
+        </div>
+    </footer>
+    
+</body>
+</html>
